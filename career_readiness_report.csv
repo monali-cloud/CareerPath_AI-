@@ -1,0 +1,73 @@
+student_id,recommended_role,skill_coverage,semantic_score,preference_match,hybrid_score,readiness_category,total_evidence,average_evidence_weight,self_declared_count,project_supported_count,verified_count,evidence_score
+STU001,Data Scientist,71.43,74.99,True,72.5,Moderate Skill Coverage,5,0.1875,5,0,0,18.75
+STU001,Data Analyst,50.0,100.0,False,65.0,Developing Skill Coverage,5,0.1875,5,0,0,18.75
+STU001,Information Security Analyst,66.67,6.51,False,48.62,Moderate Skill Coverage,5,0.1875,5,0,0,18.75
+STU001,Database Administrator,50.0,30.41,False,44.12,Developing Skill Coverage,5,0.1875,5,0,0,18.75
+STU001,Software Developer,28.57,61.54,False,38.46,Early Learning Stage,5,0.1875,5,0,0,18.75
+STU001,Frontend Developer,0.0,0.0,False,0.0,Early Learning Stage,5,0.1875,5,0,0,18.75
+STU002,Frontend Developer,80.0,85.18,True,81.55,Strong Skill Coverage,4,0.19999999999999998,4,0,0,20.0
+STU002,Data Analyst,0.0,100.0,False,30.0,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU002,Software Developer,0.0,81.95,False,24.58,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU002,Data Scientist,0.0,31.52,False,9.45,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU002,Database Administrator,0.0,23.4,False,7.02,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU002,Information Security Analyst,0.0,0.0,False,0.0,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU003,Software Developer,57.14,84.24,True,65.27,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU003,Data Analyst,33.33,100.0,False,53.33,Early Learning Stage,4,0.24,4,0,0,24.0
+STU003,Database Administrator,50.0,45.1,False,48.53,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU003,Information Security Analyst,66.67,4.55,False,48.03,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU003,Data Scientist,28.57,67.0,False,40.1,Early Learning Stage,4,0.24,4,0,0,24.0
+STU003,Frontend Developer,0.0,0.0,False,0.0,Early Learning Stage,4,0.24,4,0,0,24.0
+STU004,Data Scientist,42.86,100.0,True,60.0,Developing Skill Coverage,4,0.17142857142857143,4,0,0,17.14
+STU004,Data Analyst,33.33,97.72,False,52.65,Early Learning Stage,4,0.17142857142857143,4,0,0,17.14
+STU004,Information Security Analyst,33.33,3.67,False,24.43,Early Learning Stage,4,0.17142857142857143,4,0,0,17.14
+STU004,Database Administrator,25.0,20.87,False,23.76,Early Learning Stage,4,0.17142857142857143,4,0,0,17.14
+STU004,Software Developer,14.29,44.73,False,23.42,Early Learning Stage,4,0.17142857142857143,4,0,0,17.14
+STU004,Frontend Developer,0.0,0.0,False,0.0,Early Learning Stage,4,0.17142857142857143,4,0,0,17.14
+STU005,Frontend Developer,60.0,50.76,True,57.23,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU005,Data Analyst,16.67,100.0,False,41.67,Early Learning Stage,4,0.24,4,0,0,24.0
+STU005,Software Developer,14.29,76.81,False,33.05,Early Learning Stage,4,0.24,4,0,0,24.0
+STU005,Database Administrator,25.0,42.47,False,30.24,Early Learning Stage,4,0.24,4,0,0,24.0
+STU005,Information Security Analyst,33.33,0.0,False,23.33,Early Learning Stage,4,0.24,4,0,0,24.0
+STU005,Data Scientist,14.29,39.37,False,21.81,Early Learning Stage,4,0.24,4,0,0,24.0
+STU006,Data Analyst,66.67,100.0,True,76.67,Moderate Skill Coverage,4,0.19999999999999998,4,0,0,20.0
+STU006,Information Security Analyst,66.67,6.65,False,48.66,Moderate Skill Coverage,4,0.19999999999999998,4,0,0,20.0
+STU006,Database Administrator,50.0,42.53,False,47.76,Developing Skill Coverage,4,0.19999999999999998,4,0,0,20.0
+STU006,Data Scientist,28.57,60.77,False,38.23,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU006,Software Developer,28.57,52.77,False,35.83,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU006,Frontend Developer,0.0,0.0,False,0.0,Early Learning Stage,4,0.19999999999999998,4,0,0,20.0
+STU007,Software Developer,28.57,84.07,False,45.22,Early Learning Stage,3,0.22499999999999998,3,0,0,22.5
+STU007,Data Analyst,16.67,100.0,False,41.67,Early Learning Stage,3,0.22499999999999998,3,0,0,22.5
+STU007,Database Administrator,25.0,58.53,False,35.06,Early Learning Stage,3,0.22499999999999998,3,0,0,22.5
+STU007,Information Security Analyst,33.33,0.0,False,23.33,Early Learning Stage,3,0.22499999999999998,3,0,0,22.5
+STU007,Data Scientist,14.29,41.37,False,22.41,Early Learning Stage,3,0.22499999999999998,3,0,0,22.5
+STU007,Frontend Developer,0.0,3.23,False,0.97,Early Learning Stage,3,0.22499999999999998,3,0,0,22.5
+STU008,Information Security Analyst,66.67,0.0,False,46.67,Moderate Skill Coverage,5,0.21428571428571427,5,0,0,21.43
+STU008,Data Analyst,16.67,100.0,False,41.67,Early Learning Stage,5,0.21428571428571427,5,0,0,21.43
+STU008,Database Administrator,50.0,19.36,False,40.81,Developing Skill Coverage,5,0.21428571428571427,5,0,0,21.43
+STU008,Software Developer,28.57,68.12,False,40.43,Early Learning Stage,5,0.21428571428571427,5,0,0,21.43
+STU008,Data Scientist,14.29,57.95,False,27.39,Early Learning Stage,5,0.21428571428571427,5,0,0,21.43
+STU008,Frontend Developer,20.0,3.08,False,14.92,Early Learning Stage,5,0.21428571428571427,5,0,0,21.43
+STU009,Data Analyst,50.0,100.0,True,65.0,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU009,Data Scientist,42.86,81.54,False,54.46,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU009,Information Security Analyst,66.67,18.11,False,52.1,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU009,Database Administrator,50.0,33.08,False,44.92,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU009,Software Developer,28.57,51.36,False,35.41,Early Learning Stage,4,0.24,4,0,0,24.0
+STU009,Frontend Developer,0.0,0.0,False,0.0,Early Learning Stage,4,0.24,4,0,0,24.0
+STU010,Software Developer,57.14,100.0,True,70.0,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU010,Data Analyst,0.0,85.58,False,25.68,Early Learning Stage,4,0.24,4,0,0,24.0
+STU010,Data Scientist,0.0,53.89,False,16.17,Early Learning Stage,4,0.24,4,0,0,24.0
+STU010,Database Administrator,0.0,5.17,False,1.55,Early Learning Stage,4,0.24,4,0,0,24.0
+STU010,Information Security Analyst,0.0,0.04,False,0.01,Early Learning Stage,4,0.24,4,0,0,24.0
+STU010,Frontend Developer,0.0,0.0,False,0.0,Early Learning Stage,4,0.24,4,0,0,24.0
+STU011,Database Administrator,75.0,43.84,False,65.65,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU011,Data Analyst,33.33,100.0,False,53.33,Early Learning Stage,4,0.24,4,0,0,24.0
+STU011,Information Security Analyst,66.67,0.0,False,46.67,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU011,Software Developer,28.57,60.7,False,38.21,Early Learning Stage,4,0.24,4,0,0,24.0
+STU011,Data Scientist,28.57,40.38,False,32.11,Early Learning Stage,4,0.24,4,0,0,24.0
+STU011,Frontend Developer,0.0,10.24,False,3.07,Early Learning Stage,4,0.24,4,0,0,24.0
+STU012,Data Analyst,66.67,100.0,True,76.67,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU012,Data Scientist,42.86,57.64,False,47.3,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU012,Database Administrator,50.0,39.9,False,46.97,Developing Skill Coverage,4,0.24,4,0,0,24.0
+STU012,Information Security Analyst,66.67,0.0,False,46.67,Moderate Skill Coverage,4,0.24,4,0,0,24.0
+STU012,Software Developer,28.57,59.8,False,37.94,Early Learning Stage,4,0.24,4,0,0,24.0
+STU012,Frontend Developer,0.0,2.27,False,0.68,Early Learning Stage,4,0.24,4,0,0,24.0

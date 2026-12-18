@@ -1,0 +1,191 @@
+student_id,career_role,skill_to_learn,priority,resource,platform,resource_url
+STU001,Data Scientist,scikit-learn,High,Scikit-learn Tutorials,Official Documentation,https://scikit-learn.org/stable/tutorial/index.html
+STU001,Data Scientist,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU001,Data Scientist,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU001,Data Scientist,pytorch,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=pytorch+tutorial
+STU001,Data Scientist,tensorflow,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=tensorflow+tutorial
+STU001,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU001,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU001,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU001,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU001,Information Security Analyst,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU001,Information Security Analyst,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU001,Information Security Analyst,networking,Medium,Networking Basics,Cisco Networking Academy,https://www.netacad.com/
+STU002,Frontend Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU002,Frontend Developer,python,Medium,Python for Everybody,Coursera,https://www.py4e.com/
+STU002,Frontend Developer,sql,Medium,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU002,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU002,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU002,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU002,Data Analyst,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU002,Data Analyst,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU002,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU002,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU002,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU002,Software Developer,c++,High,C++ Tutorial,LearnCpp,https://www.learncpp.com/
+STU002,Software Developer,data structures and algorithms,High,DSA Course,GeeksforGeeks,https://www.geeksforgeeks.org/data-structures/
+STU002,Software Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU002,Software Developer,java,High,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU002,Software Developer,object oriented programming,High,Object-Oriented Programming,Microsoft Learn,https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop
+STU002,Software Developer,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU002,Software Developer,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU002,Software Developer,docker,Medium,Docker Getting Started,Docker,https://docs.docker.com/get-started/
+STU002,Software Developer,linux,Medium,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU002,Software Developer,mongodb,Medium,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU003,Software Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU003,Software Developer,java,High,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU003,Software Developer,object oriented programming,High,Object-Oriented Programming,Microsoft Learn,https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop
+STU003,Software Developer,docker,Medium,Docker Getting Started,Docker,https://docs.docker.com/get-started/
+STU003,Software Developer,linux,Medium,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU003,Software Developer,mongodb,Medium,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU003,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU003,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU003,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU003,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU003,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU003,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU003,Database Administrator,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU003,Database Administrator,mongodb,High,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU003,Database Administrator,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU003,Database Administrator,java,Medium,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU004,Data Scientist,machine learning,High,Machine Learning Specialization,Coursera,https://www.coursera.org/specializations/machine-learning-introduction
+STU004,Data Scientist,numpy,High,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU004,Data Scientist,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU004,Data Scientist,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU004,Data Scientist,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU004,Data Scientist,pytorch,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=pytorch+tutorial
+STU004,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU004,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU004,Data Analyst,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU004,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU004,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU004,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU004,Information Security Analyst,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU004,Information Security Analyst,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU004,Information Security Analyst,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU004,Information Security Analyst,networking,Medium,Networking Basics,Cisco Networking Academy,https://www.netacad.com/
+STU005,Frontend Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU005,Frontend Developer,react,High,React Learn,Official Documentation,https://react.dev/learn
+STU005,Frontend Developer,python,Medium,Python for Everybody,Coursera,https://www.py4e.com/
+STU005,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU005,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU005,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU005,Data Analyst,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU005,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU005,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU005,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU005,Software Developer,c++,High,C++ Tutorial,LearnCpp,https://www.learncpp.com/
+STU005,Software Developer,data structures and algorithms,High,DSA Course,GeeksforGeeks,https://www.geeksforgeeks.org/data-structures/
+STU005,Software Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU005,Software Developer,java,High,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU005,Software Developer,object oriented programming,High,Object-Oriented Programming,Microsoft Learn,https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop
+STU005,Software Developer,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU005,Software Developer,docker,Medium,Docker Getting Started,Docker,https://docs.docker.com/get-started/
+STU005,Software Developer,linux,Medium,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU005,Software Developer,mongodb,Medium,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU006,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU006,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU006,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU006,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU006,Information Security Analyst,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU006,Information Security Analyst,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU006,Information Security Analyst,networking,Medium,Networking Basics,Cisco Networking Academy,https://www.netacad.com/
+STU006,Database Administrator,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU006,Database Administrator,mongodb,High,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU006,Database Administrator,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU006,Database Administrator,java,Medium,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU007,Software Developer,c++,High,C++ Tutorial,LearnCpp,https://www.learncpp.com/
+STU007,Software Developer,data structures and algorithms,High,DSA Course,GeeksforGeeks,https://www.geeksforgeeks.org/data-structures/
+STU007,Software Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU007,Software Developer,object oriented programming,High,Object-Oriented Programming,Microsoft Learn,https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop
+STU007,Software Developer,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU007,Software Developer,docker,Medium,Docker Getting Started,Docker,https://docs.docker.com/get-started/
+STU007,Software Developer,linux,Medium,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU007,Software Developer,mongodb,Medium,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU007,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU007,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU007,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU007,Data Analyst,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU007,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU007,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU007,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU007,Database Administrator,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU007,Database Administrator,mongodb,High,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU007,Database Administrator,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU007,Database Administrator,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU008,Information Security Analyst,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU008,Information Security Analyst,networking,Medium,Networking Basics,Cisco Networking Academy,https://www.netacad.com/
+STU008,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU008,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU008,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU008,Data Analyst,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU008,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU008,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU008,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU008,Database Administrator,mongodb,High,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU008,Database Administrator,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU008,Database Administrator,java,Medium,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU009,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU009,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU009,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU009,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU009,Data Scientist,machine learning,High,Machine Learning Specialization,Coursera,https://www.coursera.org/specializations/machine-learning-introduction
+STU009,Data Scientist,numpy,High,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU009,Data Scientist,scikit-learn,High,Scikit-learn Tutorials,Official Documentation,https://scikit-learn.org/stable/tutorial/index.html
+STU009,Data Scientist,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU009,Data Scientist,pytorch,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=pytorch+tutorial
+STU009,Data Scientist,tensorflow,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=tensorflow+tutorial
+STU009,Information Security Analyst,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU009,Information Security Analyst,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU009,Information Security Analyst,networking,Medium,Networking Basics,Cisco Networking Academy,https://www.netacad.com/
+STU010,Software Developer,git,High,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU010,Software Developer,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU010,Software Developer,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU010,Software Developer,docker,Medium,Docker Getting Started,Docker,https://docs.docker.com/get-started/
+STU010,Software Developer,linux,Medium,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU010,Software Developer,mongodb,Medium,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU010,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU010,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU010,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU010,Data Analyst,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU010,Data Analyst,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU010,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU010,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU010,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU010,Data Scientist,machine learning,High,Machine Learning Specialization,Coursera,https://www.coursera.org/specializations/machine-learning-introduction
+STU010,Data Scientist,numpy,High,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU010,Data Scientist,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU010,Data Scientist,python,High,Python for Everybody,Coursera,https://www.py4e.com/
+STU010,Data Scientist,scikit-learn,High,Scikit-learn Tutorials,Official Documentation,https://scikit-learn.org/stable/tutorial/index.html
+STU010,Data Scientist,sql,High,SQL Tutorial,SQLBolt,https://sqlbolt.com/
+STU010,Data Scientist,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU010,Data Scientist,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU010,Data Scientist,pytorch,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=pytorch+tutorial
+STU010,Data Scientist,tensorflow,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=tensorflow+tutorial
+STU011,Database Administrator,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU011,Database Administrator,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU011,Database Administrator,java,Medium,Java Tutorials,W3Schools,https://www.w3schools.com/java/
+STU011,Data Analyst,excel,High,Excel Training,Microsoft Learn,https://support.microsoft.com/en-us/excel
+STU011,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU011,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU011,Data Analyst,statistics,High,Statistics and Probability,Khan Academy,https://www.khanacademy.org/math/statistics-probability
+STU011,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU011,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU011,Information Security Analyst,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU011,Information Security Analyst,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU011,Information Security Analyst,networking,Medium,Networking Basics,Cisco Networking Academy,https://www.netacad.com/
+STU012,Data Analyst,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU012,Data Analyst,power bi,High,Power BI Learning,Microsoft Learn,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+STU012,Data Analyst,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU012,Data Analyst,numpy,Medium,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU012,Data Scientist,machine learning,High,Machine Learning Specialization,Coursera,https://www.coursera.org/specializations/machine-learning-introduction
+STU012,Data Scientist,numpy,High,NumPy Tutorials,Official Documentation,https://numpy.org/learn/
+STU012,Data Scientist,pandas,High,Pandas Getting Started,Official Documentation,https://pandas.pydata.org/docs/getting_started/
+STU012,Data Scientist,scikit-learn,High,Scikit-learn Tutorials,Official Documentation,https://scikit-learn.org/stable/tutorial/index.html
+STU012,Data Scientist,matplotlib,Medium,Matplotlib Tutorials,Official Documentation,https://matplotlib.org/stable/tutorials/index.html
+STU012,Data Scientist,pytorch,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=pytorch+tutorial
+STU012,Data Scientist,tensorflow,Medium,Search official documentation,Official learning resources,https://www.google.com/search?q=tensorflow+tutorial
+STU012,Database Administrator,linux,High,Linux Journey,Linux Journey,https://linuxjourney.com/
+STU012,Database Administrator,mongodb,High,MongoDB University,MongoDB,https://learn.mongodb.com/
+STU012,Database Administrator,git,Medium,Git Handbook,GitHub,https://docs.github.com/en/get-started/using-git/about-git
+STU012,Database Administrator,java,Medium,Java Tutorials,W3Schools,https://www.w3schools.com/java/

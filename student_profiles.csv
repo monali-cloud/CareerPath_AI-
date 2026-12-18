@@ -1,0 +1,13 @@
+student_id,education,year,skills,projects,internships,certifications,preferred_roles
+STU001,B.Tech CSE,3,"['Python', 'Pandas', 'NumPy', 'SQL', 'Machine Learning']","['Fake News Detection', 'Sales Analysis']",['AI/ML Internship'],['AI/ML Certificate'],"['Data Scientist', 'AI/ML Engineer']"
+STU002,B.Tech IT,3,"['HTML', 'CSS', 'JavaScript', 'React']","['Personal Portfolio', 'E-commerce Website']",[],['Web Development Certificate'],['Frontend Developer']
+STU003,B.Tech CSE,2,"['C++', 'Python', 'SQL', 'DSA']",['Student Management System'],[],[],['Software Developer']
+STU004,B.Tech AI,3,"['Python', 'Scikit-learn', 'TensorFlow', 'Pandas']","['Image Classification', 'House Price Prediction']",['ML Research Internship'],['Machine Learning Certificate'],"['AI/ML Engineer', 'Data Scientist']"
+STU005,B.Tech CSE,2,"['HTML', 'CSS', 'JavaScript', 'SQL']",['College Website'],[],[],"['Frontend Developer', 'Backend Developer']"
+STU006,B.Tech IT,3,"['Python', 'SQL', 'Excel', 'Power BI']",['Business Sales Dashboard'],['Data Analytics Internship'],['Power BI Certificate'],"['Data Analyst', 'Business Intelligence Analyst']"
+STU007,B.Tech CSE,2,"['Java', 'SQL', 'Spring Boot']",['Library Management System'],[],[],['Backend Developer']
+STU008,B.Tech CSE,3,"['Python', 'Linux', 'Docker', 'AWS', 'Git']",['Cloud Deployment Project'],['Cloud Internship'],['AWS Certificate'],"['Cloud Engineer', 'DevOps Engineer']"
+STU009,B.Tech AI,2,"['Python', 'Pandas', 'Matplotlib', 'SQL']",['Student Performance Analysis'],[],[],['Data Analyst']
+STU010,B.Tech CSE,3,"['C++', 'Java', 'DSA', 'OOP']",['Online Judge Platform'],[],['Programming Certificate'],['Software Developer']
+STU011,B.Tech IT,2,"['Python', 'SQL', 'MongoDB', 'Flask']",['REST API Project'],[],[],['Backend Developer']
+STU012,B.Tech CSE,3,"['Python', 'Excel', 'SQL', 'Statistics']",['Customer Analysis'],[],['Data Analytics Certificate'],"['Data Analyst', 'Business Analyst']"

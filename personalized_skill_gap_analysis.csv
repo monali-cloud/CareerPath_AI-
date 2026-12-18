@@ -1,0 +1,37 @@
+student_id,career_role,matched_core_skills,missing_core_skills,matched_additional_skills,missing_additional_skills,core_skill_coverage
+STU001,Data Scientist,"['machine learning', 'numpy', 'pandas', 'python', 'sql']","['scikit-learn', 'statistics']",[],"['matplotlib', 'pytorch', 'tensorflow']",71.43
+STU001,Data Analyst,"['pandas', 'python', 'sql']","['excel', 'power bi', 'statistics']",['numpy'],['matplotlib'],50.0
+STU001,Information Security Analyst,"['python', 'sql']",['linux'],[],"['git', 'networking']",66.67
+STU002,Frontend Developer,"['css', 'html', 'javascript', 'react']",['git'],[],"['python', 'sql']",80.0
+STU002,Data Analyst,[],"['excel', 'pandas', 'power bi', 'python', 'sql', 'statistics']",[],"['matplotlib', 'numpy']",0.0
+STU002,Software Developer,[],"['c++', 'data structures and algorithms', 'git', 'java', 'object oriented programming', 'python', 'sql']",[],"['docker', 'linux', 'mongodb']",0.0
+STU003,Software Developer,"['c++', 'data structures and algorithms', 'python', 'sql']","['git', 'java', 'object oriented programming']",[],"['docker', 'linux', 'mongodb']",57.14
+STU003,Data Analyst,"['python', 'sql']","['excel', 'pandas', 'power bi', 'statistics']",[],"['matplotlib', 'numpy']",33.33
+STU003,Database Administrator,"['python', 'sql']","['linux', 'mongodb']",[],"['git', 'java']",50.0
+STU004,Data Scientist,"['pandas', 'python', 'scikit-learn']","['machine learning', 'numpy', 'sql', 'statistics']",['tensorflow'],"['matplotlib', 'pytorch']",42.86
+STU004,Data Analyst,"['pandas', 'python']","['excel', 'power bi', 'sql', 'statistics']",[],"['matplotlib', 'numpy']",33.33
+STU004,Information Security Analyst,['python'],"['linux', 'sql']",[],"['git', 'networking']",33.33
+STU005,Frontend Developer,"['css', 'html', 'javascript']","['git', 'react']",['sql'],['python'],60.0
+STU005,Data Analyst,['sql'],"['excel', 'pandas', 'power bi', 'python', 'statistics']",[],"['matplotlib', 'numpy']",16.67
+STU005,Software Developer,['sql'],"['c++', 'data structures and algorithms', 'git', 'java', 'object oriented programming', 'python']",[],"['docker', 'linux', 'mongodb']",14.29
+STU006,Data Analyst,"['excel', 'power bi', 'python', 'sql']","['pandas', 'statistics']",[],"['matplotlib', 'numpy']",66.67
+STU006,Information Security Analyst,"['python', 'sql']",['linux'],[],"['git', 'networking']",66.67
+STU006,Database Administrator,"['python', 'sql']","['linux', 'mongodb']",[],"['git', 'java']",50.0
+STU007,Software Developer,"['java', 'sql']","['c++', 'data structures and algorithms', 'git', 'object oriented programming', 'python']",[],"['docker', 'linux', 'mongodb']",28.57
+STU007,Data Analyst,['sql'],"['excel', 'pandas', 'power bi', 'python', 'statistics']",[],"['matplotlib', 'numpy']",16.67
+STU007,Database Administrator,['sql'],"['linux', 'mongodb', 'python']",['java'],['git'],25.0
+STU008,Information Security Analyst,"['linux', 'python']",['sql'],['git'],['networking'],66.67
+STU008,Data Analyst,['python'],"['excel', 'pandas', 'power bi', 'sql', 'statistics']",[],"['matplotlib', 'numpy']",16.67
+STU008,Database Administrator,"['linux', 'python']","['mongodb', 'sql']",['git'],['java'],50.0
+STU009,Data Analyst,"['pandas', 'python', 'sql']","['excel', 'power bi', 'statistics']",['matplotlib'],['numpy'],50.0
+STU009,Data Scientist,"['pandas', 'python', 'sql']","['machine learning', 'numpy', 'scikit-learn', 'statistics']",['matplotlib'],"['pytorch', 'tensorflow']",42.86
+STU009,Information Security Analyst,"['python', 'sql']",['linux'],[],"['git', 'networking']",66.67
+STU010,Software Developer,"['c++', 'data structures and algorithms', 'java', 'object oriented programming']","['git', 'python', 'sql']",[],"['docker', 'linux', 'mongodb']",57.14
+STU010,Data Analyst,[],"['excel', 'pandas', 'power bi', 'python', 'sql', 'statistics']",[],"['matplotlib', 'numpy']",0.0
+STU010,Data Scientist,[],"['machine learning', 'numpy', 'pandas', 'python', 'scikit-learn', 'sql', 'statistics']",[],"['matplotlib', 'pytorch', 'tensorflow']",0.0
+STU011,Database Administrator,"['mongodb', 'python', 'sql']",['linux'],[],"['git', 'java']",75.0
+STU011,Data Analyst,"['python', 'sql']","['excel', 'pandas', 'power bi', 'statistics']",[],"['matplotlib', 'numpy']",33.33
+STU011,Information Security Analyst,"['python', 'sql']",['linux'],[],"['git', 'networking']",66.67
+STU012,Data Analyst,"['excel', 'python', 'sql', 'statistics']","['pandas', 'power bi']",[],"['matplotlib', 'numpy']",66.67
+STU012,Data Scientist,"['python', 'sql', 'statistics']","['machine learning', 'numpy', 'pandas', 'scikit-learn']",[],"['matplotlib', 'pytorch', 'tensorflow']",42.86
+STU012,Database Administrator,"['python', 'sql']","['linux', 'mongodb']",[],"['git', 'java']",50.0
